@@ -1,0 +1,4 @@
+msg*.txt
+msg.tag
+hmac.key
+__pycache__/
